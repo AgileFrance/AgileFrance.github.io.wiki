@@ -13,9 +13,13 @@ Pour voir l'état d'un répertoire il y a 30 minutes :
 
 `keybase fs ls --reltime 30m /keybase/team/agile_france`
 
-Pour copier la version d'un fichier ou d'un répertoire il y a 30 minutes vers un sous-répertoire actuel de keybase :
+Pour copier la version d'un fichier il y a 30 minutes vers un sous-répertoire actuel de keybase :
 
-`keybase fs cp --reltime 120m /keybase/team/agile_france/Bilans /keybase/team/agile_france`
+`keybase fs cp --reltime 30m /keybase/team/agile_france/Bilans/mon_fichier /keybase/team/agile_france/`
+
+Pour copier la version d'un répertoire supprimé il y a 30 minutes vers un sous-répertoire actuel de keybase :
+
+`keybase fs cp --reltime 30m -r /keybase/team/agile_france/Bilans/2020 /keybase/team/agile_france/`
 
 
 Plus d'infos disponible dans la [documentation keybase](https://book.keybase.io/docs/files/details#time-travel)
