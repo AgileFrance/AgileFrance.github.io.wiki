@@ -1,5 +1,3 @@
-# Manuel du co-référent‧e
-
 ## Valider une comptabilité d'initiative
 
 1. Aller dans [Comptabilité -> Documents](https://agile-france.assoconnect.com/comptabilite/documents/depenses-recettes/110702) sur AssoConnect.
