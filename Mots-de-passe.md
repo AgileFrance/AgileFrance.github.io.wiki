@@ -1,5 +1,3 @@
-# Mots de passe
-
 Les identifiants et mots de passe des services en ligne utilisés par l'association sont accessibles avec l'application de gestion de mots de passe Buttercup.
 
 Pour y accéder :
