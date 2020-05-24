@@ -1,12 +1,12 @@
 Chaque membre du bureau s’engage à être référent·e pour au moins une initiative. Cela implique de :
 
-• Donner accès aux outils à l'équipe.
-• Répondre aux questions de l'équipe.
-• Valider les virements préparés par l'équipe.
-• Donner un numéro de téléphone pour être joignable en cas d'urgence.
-• Présenter l'état de l'initiative et lever les éventuelles alertes lors du standup.
-• Représenter l'association lors de l'événement.
-• Gérer le bilan comptable.
+- Donner accès aux outils à l'équipe.
+- Répondre aux questions de l'équipe.
+- Valider les virements préparés par l'équipe.
+- Donner un numéro de téléphone pour être joignable en cas d'urgence.
+- Présenter l'état de l'initiative et lever les éventuelles alertes lors du standup.
+- Représenter l'association lors de l'événement.
+- Gérer le bilan comptable.
 
 Cela ne signifie pas être seule : tous les échanges sont toujours adressés à bureau@agile-france.org, et il est toujours bienvenu de demander de l’aide. Il s'agit simplement d'être responsabilité vis-à-vis du bon fonctionnement de l’initiative.
 
