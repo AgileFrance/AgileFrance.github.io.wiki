@@ -1,5 +1,3 @@
-# Nouveau membre du bureau
-
 - Créer un compte AssoConnect.
 - Créer un compte Crédit Mutuel.
 	- Recevoir la carte à codes par voie postale pour pouvoir émettre des virements.
