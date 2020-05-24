@@ -17,6 +17,6 @@ Pour copier la version d'un fichier ou d'un répertoire il y a 30mn vers un sous
 
 `keybase fs cp --reltime 120m /keybase/team/agile_france/Bilans /keybase/team/agile_france`
 
-
+Plus d'infos disponible dans la [documentation keybase](https://book.keybase.io/docs/files/details#time-travel)
 
 
