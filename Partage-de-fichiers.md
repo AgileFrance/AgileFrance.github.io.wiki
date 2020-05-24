@@ -1,0 +1,22 @@
+L'association utilise keybase notamment pour le partage de fichiers entre membres du bureau.
+
+# Installation
+
+- [Installer Keybase](https://keybase.io/download)
+- Rejoindre l'équipe. Dans le menu Teams, cliquer sur "Join a team" et indiquer agile_france
+
+# Récupérer des anciennes de versions de fichiers
+
+Si vous avez par mégarde modifié ou supprimé des fichiers, le système de fichiers utilisé par keybase permet de récupérer une version antérieure (jusqu'à 2 semaines)
+
+Pour voir l'état d'un répertoire il y a 30mn :
+
+`keybase fs ls --reltime 30m /keybase/team/agile_france`
+
+Pour copier la version d'un fichier ou d'un répertoire il y a 30mn vers un sous-répertoire actuel de keybase :
+
+`keybase fs cp --reltime 120m /keybase/team/agile_france/Bilans /keybase/team/agile_france`
+
+
+
+
