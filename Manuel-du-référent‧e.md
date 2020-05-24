@@ -1,5 +1,3 @@
-# Manuel du référent‧e
-
 Chaque membre du bureau s’engage à être référent·e pour au moins une initiative. Cela implique de :
 
 • Donner accès aux outils à l'équipe.
