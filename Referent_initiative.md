@@ -1,8 +1,24 @@
 # Manuel du référent‧e
 
+Chaque membre du bureau s’engage à être référent·e pour au moins une initiative. Cela implique de :
+
+• Donner accès aux outils à l'équipe.
+• Répondre aux questions de l'équipe.
+• Valider les virements préparés par l'équipe.
+• Donner un numéro de téléphone pour être joignable en cas d'urgence.
+• Présenter l'état de l'initiative et lever les éventuelles alertes lors du standup.
+• Représenter l'association lors de l'événement.
+• Gérer le bilan comptable.
+
+Cela ne signifie pas être seule : tous les échanges sont toujours adressés à bureau@agile-france.org, et il est toujours bienvenu de demander de l’aide. Il s'agit simplement d'être responsabilité vis-à-vis du bon fonctionnement de l’initiative.
+
+Le délai de réponse attendu aux demandes des initiatives est de 7 jours pour la personne référente.
+À défaut de réponse dans ce délai, le reste du bureau a 7 jours pour répondre si le point de contact est défaillant‧e. Au-delà, on empêche l’initiative de fonctionner correctement et nous sommes collectivement défaillants.
+
+
 ## Démarrer une initiative
 
-1. Envoyer le mail de récap à l'équipe.
+### Envoyer le mail de confirmation à l'équipe
 
 Template de mail :
 
@@ -59,25 +75,40 @@ Les personnes adhérentes à l’association dans votre équipe vont recevoir un
 Dans tous les cas, dès que vous commencerez à engager des frais, gardez tous les justificatifs !
 ```
 
-2. Créer un compte Lydia (si besoin).
-	- Créer un compte partagé du nom de l'identifiant de l'initiative.
-	- Ajouter tout le bureau avec les droits d'administration et de vue des transactions.
-	- Ajouter les adhérent·e·s à l'association membres de l'équipe d'organisation avec les droits de dépense d'argent et de vue des transactions.
-	- Virer la somme depuis le compte Agile France vers le compte de l'initiative.
-3. Créer le budget dans AssoConnect.
-	- Aller dans [Comptabilité -> Budgets](https://agile-france.assoconnect.com/comptabilite/parametrage/budgets/liste/110702).
-	- Créer un nouveau Budget au nom de l'initiative.
-	- Ajouter un sous-budget par catégorie de dépense ou de recette (par exemple « billets », « défraiement bénévoles », « outils »…).
-4. Créer les délégations dans Crédit Mutuel (si besoin).
-5. Référencer l'initiative sur le site.
-	- [Éditer la page](https://github.com/AgileFrance/AgileFrance.github.io/edit/master/_pages/index.md) qui liste les initiatives.
-	- Ajouter le nom de l'initiative dans l'année correspondante.
-	- Ouvrir une pull request.
-6. Donner les droits sur TweetDeck.
-7. Communiquer.
-	- Publier un tweet.
-	- Publier un post sur LinkedIn.
-	- Envoyer un mail aux adhérent·e·s via AssoConnect.
+### Créer un compte Lydia (si besoin)
+
+Le Crédit Mutuel ne fournit pas de carte bancaire, et le service paiement web est payant et complexe.
+
+Nous utilisons [Lydia](https://lydia-app.com) pour manipuler un compte bancaire à partir duquel nous pouvons générer des cartes bancaires virtuelles qui permettent de payer des achats sur internet et par paiement sans contact sur smartphone.
+
+1. Créer un compte partagé du nom de l'identifiant de l'initiative.
+2. Ajouter tout le bureau avec les droits d'administration et de vue des transactions.
+3. Ajouter les adhérent·e·s à l'association membres de l'équipe d'organisation avec les droits de dépense d'argent et de vue des transactions.
+4. Virer la somme depuis le compte Agile France vers le compte de l'initiative.
+
+> Attention, ne jamais faire de virement bancaire depuis Crédit Mutuel directement vers ce compte pour le recharger, toujours passer par le compte Lydia de l'association afin de permettre la traçabilité des opérations (les comptes Lydia des initiatives sont fermés en fin d'exercice, ce qui efface leur historique).
+
+### Créer un budget dans AssoConnect
+
+1. Aller dans [Comptabilité → Paramétrage → Budgets](https://agile-france.assoconnect.com/comptabilite/parametrage/budgets/liste/110702).
+2. Créer un nouveau Budget au nom de l'initiative.
+3. Ajouter un sous-budget par catégorie de dépense ou de recette (par exemple « billets », « défraiement bénévoles », « outils »…).
+
+### Créer les délégations dans Crédit Mutuel (si besoin)
+
+### Référencer l'initiative sur le site
+
+1. [Éditer la page](https://github.com/AgileFrance/AgileFrance.github.io/edit/master/_pages/index.md) qui liste les initiatives.
+2. Ajouter le nom de l'initiative dans l'année correspondante.
+3. Ouvrir une pull request.
+
+### Donner les droits sur TweetDeck
+
+### Communiquer
+
+- Publier un tweet.
+- Publier un post sur LinkedIn.
+- Envoyer un mail aux adhérent·e·s via AssoConnect.
 
 
 ## Clore une initiative
