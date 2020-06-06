@@ -111,10 +111,30 @@ Nous utilisons [Lydia](https://lydia-app.com) pour manipuler un compte bancaire 
 
 ## Clore une initiative
 
-1. Retirer les droits sur TweetDeck.
-2. Solder le compte Lydia.
-	- Transférer tout l'argent restant sur le compte de l'initiative vers le compte Lydia de l'association.
-	- Ne pas fermer le compte Lydia de l'initiative à ce moment-là ! C'est le seul moyen de pointer les dépenses, une fois qu'il sera fermé l'historique sera perdu.
-3. Clôturer les délégations dans Crédit Mutuel.
-4. Effectuer le bilan comptable.
-5. Demander la validation des comptes au co-référent·e.
+### Retirer les droits sur TweetDeck
+
+
+### Solder le compte Lydia
+
+- Transférer tout l'argent restant sur le compte de l'initiative vers le compte Lydia de l'association.
+- Ne pas fermer le compte Lydia de l'initiative à ce moment-là ! C'est le seul moyen de pointer les dépenses, une fois qu'il sera fermé l'historique sera perdu.
+
+### Clôturer les délégations dans Crédit Mutuel
+
+### Effectuer le bilan comptable dans AssoConnect
+
+- S'assurer que toutes les écritures liées à l'initiative sont rapprochées. Au besoin, demander les pièces justificatives manquantes à l'équipe d'organisation.
+- Une fois toutes les écritures rapprochées, aller dans [Comptabilité → Documents → Dépenses-Recettes](https://agile-france.assoconnect.com/comptabilite/documents/depenses-recettes/110702), sélectionner l'initiative et générer les documents.
+
+### Demander la validation des comptes au co-référent‧e
+
+### Donner quittance de gestion l'équipe d'organisation
+
+**Une fois les comptes validés par le co-référent‧e** (factures vérifiées une à une et exportées, avec les bilans, dans Keybase).
+
+Envoyer un mail à l'équipe d'organisation avec le bureau en copie pour :
+
+- Récapituler le déroulé.
+- Transmettre le bilan comptable final.
+- Donner explicitement quittance de gestion.
+- Proposer une rétrospective (des interactions entre le bureau et l'équipe d'organisation).
