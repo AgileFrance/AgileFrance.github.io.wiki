@@ -5,9 +5,10 @@
 3. Sélectionner le budget de l'initiative.
 4. Pour chaque ligne dépense ou recette :
 
-	A. Cliquer sur la ligne pour faire apparaître l'entrée comptable.
-	B. Télécharger la facture associée (ne pas supprimer le fichier associé !).
-	C. Vérifier que la facture correspond (montant, destinataire, libellé) à ce qui est entré en comptabilité.
+> Cliquer sur la ligne pour faire apparaître l'entrée comptable.
+> Télécharger la facture associée (ne pas supprimer le fichier associé !).
+> Vérifier que la facture correspond (montant, destinataire, libellé) à ce qui est entré en comptabilité.
+
 5. Vérifier que le compte Lydia associé a bien été mis à 0.
 
 Si toutes les entrées sont bonnes :
