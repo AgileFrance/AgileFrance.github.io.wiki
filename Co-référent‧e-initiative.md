@@ -1,12 +1,14 @@
 ## Valider une comptabilité d'initiative
 
-1. Aller dans [Comptabilité -> Documents](https://agile-france.assoconnect.com/comptabilite/documents/depenses-recettes/110702) sur AssoConnect.
-2. Sélectionner le budget de l'initiative.
-3. Pour chaque ligne dépense ou recette :
+1. Vérifier que toutes les écritures comptables de l'évenement ont été rapprochées
+2. Aller dans [Comptabilité -> Documents](https://agile-france.assoconnect.com/comptabilite/documents/depenses-recettes/110702) sur AssoConnect.
+3. Sélectionner le budget de l'initiative.
+4. Pour chaque ligne dépense ou recette :
+
 	A. Cliquer sur la ligne pour faire apparaître l'entrée comptable.
 	B. Télécharger la facture associée (ne pas supprimer le fichier associé !).
 	C. Vérifier que la facture correspond (montant, destinataire, libellé) à ce qui est entré en comptabilité.
-4. Vérifier que le compte Lydia associé a bien été mis à 0.
+5. Vérifier que le compte Lydia associé a bien été mis à 0.
 
 Si toutes les entrées sont bonnes :
 
