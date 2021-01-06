@@ -4,9 +4,11 @@
 
 Obtenir la facture depuis le compte Crédit Mutuel > Services > Documents et Contrats > Autres Documents.
 
+![Factures Crédit Mutuel](factures-credit-mutuel.png)
+
 Faire une [entrée de type dépense](https://agile-france.assoconnect.com/comptabilite/saisie/choix/110702) de 7,60 € dans AssoConnect.
 
-#### 1er écran 
+#### 1er écran
 
 - Libellé : CréditMutuel
 - Catégorie : Service bancaire et assimilés
@@ -45,7 +47,7 @@ Faire les rapprochements
 
 ## TODO
 
-Sur le compte Lydia : 
+Sur le compte Lydia :
 * Lydia
 * Xero
 * Loomio
