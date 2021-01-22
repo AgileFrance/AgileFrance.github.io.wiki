@@ -51,3 +51,8 @@ Sur le compte Lydia :
 * Lydia
 * Xero
 * Loomio
+
+
+## En cas d'erreur d'import du flux bancaire
+
+Il est déjà arrivé une fois qu'une opération apparaisse par erreur en doublon dans l'import automatique du flux bancaire. Ça n'est pas censé arriver, mais si c'est le cas, AssoConnect explique comment [effacer une telle entrée](https://help.assoconnect.com/hc/fr/articles/115002650689-Choisir-sa-méthode-de-rapprochement#h_d6e0a21d-411c-4b37-90a1-681bab723b4e).
